@@ -192,6 +192,20 @@ docker-compose.yml  local TimescaleDB + Redis (localhost only)
 - Conventional Commits, small reviewable changes, test evidence in
   every PR. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Long-Term Vision
+
+The long-term goal of IWM is to develop a self-hosted market intelligence platform that combines quantitative research, systematic risk evaluation, and transparent decision-making.
+
+Future development may explore:
+- Integration with additional market-data providers.
+- Advanced market regime and volatility analysis.
+- Multi-strategy portfolio research.
+- Improved research explainability and performance attribution.
+- Expanded historical replay and stress-testing capabilities.
+- More comprehensive monitoring and operational reporting.
+
+Any future expansion toward live execution will require separate authorization, independent safety reviews, and empirical validation. Paper trading remains the only supported execution mode.
+
 ## Troubleshooting
 
 - **`python3: command not found` / wrong version** — install Python
